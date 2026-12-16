@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /privacy-policy/
+Disallow: /thank-you/
+Disallow: /resources/
+
+Sitemap: https://electricianproswarren.com/sitemap.xml
