@@ -12,7 +12,7 @@
   <meta property="og:title" content="Electrical Services in Warren, MI | Electrician Pros Warren" />
   <meta property="og:description" content="Electrical installations, repairs, panel upgrades, lighting, EV chargers, generators &amp; 24-hour emergency service in Warren, MI. Call 586-300-2212." />
   <meta property="og:url" content="https://electricianproswarren.com/services/" />
-  <meta property="og:image" content="https://electricianproswarren.com/images/hero-main.webp" />
+  <meta property="og:image" content="https://electricianproswarren.com/images/r-panel-hallway.jpg" />
   <meta property="og:locale" content="en_US" />
   <meta name="theme-color" content="#fdb913" />
   <script type="application/ld+json">
@@ -65,7 +65,11 @@
     .section-title { font-size: clamp(1.5rem, 3vw, 2.2rem); font-weight: 800; color: var(--navy); margin-bottom: 14px; }
     .section-sub { font-size: 1rem; color: var(--muted); max-width: 700px; margin-bottom: 48px; line-height: 1.75; }
     .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 28px; }
-    .service-block { background: var(--gray); border-radius: 12px; padding: 28px 24px; border-left: 4px solid var(--yellow); }
+    .service-block { background: var(--gray); border-radius: 12px; border-left: 4px solid var(--yellow); overflow: hidden; display: flex; flex-direction: column; }
+    .service-block .sb-img { height: 190px; overflow: hidden; background: #e9ecf2; }
+    .service-block .sb-img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s ease; }
+    .service-block:hover .sb-img img { transform: scale(1.05); }
+    .service-block .sb-body { padding: 24px; }
     .service-block h3 { font-size: 1.05rem; font-weight: 700; color: var(--navy); margin-bottom: 10px; display: flex; align-items: center; gap: 10px; }
     .service-block h3 svg { width: 22px; height: 22px; color: var(--yellow-dark); flex-shrink: 0; }
     .service-block p { font-size: 0.88rem; color: var(--muted); line-height: 1.7; margin-bottom: 12px; }
@@ -131,6 +135,8 @@
     <div class="services-grid">
 
       <div class="service-block">
+        <div class="sb-img"><img src="../images/r-outlet-screwdriver.jpg" alt="Electrician wiring a new residential outlet" loading="lazy" width="640" height="420" /></div>
+        <div class="sb-body">
         <h3><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>Electrical Installations</h3>
         <p>New wiring, outlets, switches, circuit breakers, smoke &amp; CO detectors, ceiling fans, and smart home devices installed safely and to code.</p>
         <ul>
@@ -140,9 +146,12 @@
           <li>Smart home controls &amp; dimmers</li>
           <li>Dedicated circuits for appliances</li>
         </ul>
+        </div>
       </div>
 
       <div class="service-block">
+        <div class="sb-img"><img src="../images/r-light-fixture.jpg" alt="Electrician installing a light fixture in a home" loading="lazy" width="640" height="420" /></div>
+        <div class="sb-body">
         <h3><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="5"/><path stroke-linecap="round" d="M12 2v2M12 20v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M2 12h2M20 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>Lighting Installations</h3>
         <p>Indoor and outdoor lighting upgrades for any home or business &mdash; from recessed lighting to full landscape illumination.</p>
         <ul>
@@ -152,9 +161,12 @@
           <li>Motion-activated &amp; security lights</li>
           <li>Outdoor landscape &amp; pathway lighting</li>
         </ul>
+        </div>
       </div>
 
       <div class="service-block">
+        <div class="sb-img"><img src="../images/r-wall-wiring.jpg" alt="Electrician repairing wiring inside a wall box" loading="lazy" width="640" height="420" /></div>
+        <div class="sb-body">
         <h3><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path stroke-linecap="round" stroke-linejoin="round" d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>Electrical Repairs</h3>
         <p>Fast, reliable diagnosis and repair of electrical problems &mdash; from tripping breakers to outlets that stopped working.</p>
         <ul>
@@ -164,9 +176,12 @@
           <li>Code violations &amp; safety corrections</li>
           <li>Electrical inspections &amp; troubleshooting</li>
         </ul>
+        </div>
       </div>
 
       <div class="service-block">
+        <div class="sb-img"><img src="../images/r-panel-basement.jpg" alt="Electrician upgrading a home electrical panel" loading="lazy" width="640" height="420" /></div>
+        <div class="sb-body">
         <h3><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="20" height="18" rx="2"/><path stroke-linecap="round" d="M9 3v18M15 3v18M2 9h20M2 15h20"/></svg>Panel Upgrades</h3>
         <p>Replace aging or undersized electrical panels with modern, code-compliant service panels to meet today&rsquo;s power demands.</p>
         <ul>
@@ -176,9 +191,12 @@
           <li>Sub-panel installation</li>
           <li>Permit-pulled, code-compliant work</li>
         </ul>
+        </div>
       </div>
 
       <div class="service-block">
+        <div class="sb-img"><img src="../images/r-dishwasher-hookup.jpg" alt="Electrician wiring a dishwasher in a kitchen" loading="lazy" width="640" height="420" /></div>
+        <div class="sb-body">
         <h3><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path stroke-linecap="round" d="M8 4v16M16 4v16M3 10h18M3 16h18"/></svg>Appliance Hook-Ups</h3>
         <p>Proper electrical connections for all major appliances and home equipment, including dedicated circuit runs.</p>
         <ul>
@@ -188,9 +206,12 @@
           <li>Hot tubs &amp; saunas</li>
           <li>110V to 220V conversions</li>
         </ul>
+        </div>
       </div>
 
       <div class="service-block">
+        <div class="sb-img"><img src="../images/ev-charger-wall.png" alt="Level 2 EV charger installed in a home garage" loading="lazy" width="640" height="420" /></div>
+        <div class="sb-body">
         <h3><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>EV Charger Installation</h3>
         <p>Level 2 home EV charger installation for all major vehicle brands. We handle the permit, panel work, and charger hookup.</p>
         <ul>
@@ -200,9 +221,12 @@
           <li>Permit-pulled &amp; inspected</li>
           <li>Panel capacity assessment included</li>
         </ul>
+        </div>
       </div>
 
       <div class="service-block">
+        <div class="sb-img"><img src="../images/generator-install.jpg" alt="Standby home generator installed beside a house" loading="lazy" width="640" height="420" /></div>
+        <div class="sb-body">
         <h3><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>Generator Installation</h3>
         <p>Standby and portable generator hookups to keep your home or business powered during Michigan outages.</p>
         <ul>
@@ -212,9 +236,12 @@
           <li>Whole-house generator connections</li>
           <li>Generator maintenance wiring</li>
         </ul>
+        </div>
       </div>
 
       <div class="service-block">
+        <div class="sb-img"><img src="../images/r-multimeter-panel.jpg" alt="Electrician testing a home panel with a multimeter during an emergency call" loading="lazy" width="640" height="420" /></div>
+        <div class="sb-body">
         <h3><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856C18.07 19 19 18.105 19 17c0-1-.658-1.858-1.617-2.185A7.003 7.003 0 0012 5a7 7 0 00-5.383 11.815C5.658 17.142 5 18 5 19c0 1.105.93 2 2.062 2z"/></svg>24-Hour Emergency Service</h3>
         <p>Electrical emergencies don&rsquo;t wait for business hours. We&rsquo;re available around the clock for urgent electrical issues in Warren and Macomb County.</p>
         <ul>
@@ -224,6 +251,7 @@
           <li>Breakers that won&rsquo;t reset</li>
           <li>Exposed or damaged wiring</li>
         </ul>
+        </div>
       </div>
 
     </div>
