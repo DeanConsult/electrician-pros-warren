@@ -191,6 +191,7 @@
     .stat-box { background: var(--gray); border-radius: 10px; padding: 20px; text-align: center; border-top: 3px solid var(--yellow); }
     .stat-box strong { display: block; font-size: 2rem; font-weight: 800; color: var(--navy); line-height: 1; margin-bottom: 4px; }
     .stat-box span { font-size: 0.82rem; color: var(--muted); font-weight: 500; }
+    @media (max-width: 520px) { .stat-box strong { font-size: 1.45rem; } .stat-box { padding: 18px 10px; } }
     .intro-imgs { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
     .intro-imgs img { width: 100%; border-radius: 10px; object-fit: cover; height: 220px; }
     .intro-imgs img:first-child { grid-column: span 2; height: 260px; }
@@ -222,8 +223,10 @@
     .gallery-item:hover img { transform: scale(1.06); filter: brightness(1.08); }
     @media (max-width: 700px) {
       .gallery-grid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 160px; }
-      .gallery-grid .g-wide { grid-column: span 2; }
+      .gallery-grid .g-wide { grid-column: span 1; }
       .gallery-grid .g-tall { grid-row: span 1; }
+      .gallery-grid .gallery-item:first-child { grid-column: span 2; }
+      .gallery-grid .gallery-item:last-child { grid-column: span 2; }
     }
 
     /* WHY US */
@@ -511,7 +514,7 @@
     <p class="section-sub">A look at the electrical work we do every day in Warren homes &mdash; and for local businesses.</p>
     <div class="gallery-grid">
       <div class="gallery-item g-wide"><img src="images/house-lighting.jpg" alt="Home with outdoor landscape lighting" /></div>
-      <div class="gallery-item"><img src="images/ev-charger-wall.png" alt="Wall mounted EV charger installation" /></div>
+      <div class="gallery-item"><img src="images/depositphotos_177329850-stock-photo-electrician-working-in-a-residential.jpg" alt="Electrician wiring a new outlet in a Warren home" /></div>
       <div class="gallery-item g-tall"><img src="images/pathway-lights.jpg" alt="Pathway bollard lights at night" /></div>
       <div class="gallery-item"><img src="images/r-panel-wiring-hands.jpg" alt="Close-up of an electrician wiring a breaker panel" /></div>
       <div class="gallery-item"><img src="images/r-ceiling-wiring.jpg" alt="Electrician running ceiling wiring in a home" /></div>
@@ -550,7 +553,7 @@
         <p>We stand behind every job. If something isn&rsquo;t right, we make it right &mdash; period.</p>
       </div>
     </div>
-    <img src="images/house-lighting.jpg" alt="Beautiful home with professional outdoor landscape lighting" class="why-img" />
+    <img src="images/kitchen-lights.jpg" alt="Electrician installing kitchen pendant lighting in a Warren home" class="why-img" />
   </div>
 </section>
 
